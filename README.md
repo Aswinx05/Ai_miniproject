@@ -26,12 +26,19 @@ The agent improves its gameplay over time by learning from trial and error, simi
 
 ## 🗂️ Project Structure
 📂 FlappyBird-AI
+
 ├── flappy.py # Game environment (Pygame + Gymnasium)
+
 ├── train_agent.py # Script to train the PPO agent
+
 ├── play_agent.py # Script to watch the trained AI play
+
 ├── bird.png # Bird sprite for the game
+
 ├── requirements.txt # Python dependencies
+
 └── models/ # Folder to store trained models
+
 
 🚀 Training the AI Agent
 
@@ -119,4 +126,4 @@ Train longer for even better performance
 
 Aswin Ananth S
 AI & ML Enthusiast | Mini Project on Reinforcement Learning
-📧 aswinananth5@gmail.com
+  📧aswinananth5@gmail.com
